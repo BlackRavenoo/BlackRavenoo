@@ -6,7 +6,6 @@
     </a>
   </div>
   <div id="badges">
-    <img src ="https://img.shields.io/badge/I_use_manjaro-black?logo=manjaro&logoColor=green&style=for-the-badge"/>
     <a href="https://leetcode.com/BlackRavenoo/">
       <img src="https://img.shields.io/badge/leetcode-black?logo=leetcode&logoColor=orange&style=for-the-badge" alt="LeetCode Badge"/>
     </a>
@@ -31,6 +30,7 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/archlinux/archlinux-original.svg" title="Arch Linux" **alt="Arch Linux" width="40" height="40"/>&nbsp;
 </div>
 
 ### Additional skills :
@@ -38,6 +38,7 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/godot/godot-original.svg" title="Godot" alt="Godot" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" title="bash" **alt="bash" width="40" height="40"/>&nbsp;
 </div>
 <br>
 <hr>
