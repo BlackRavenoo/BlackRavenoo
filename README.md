@@ -18,8 +18,7 @@
 <ul>
   <li>Hi, I'm BlackRavenoo.<li\>
   <li>I worked as a Backend Developer at <a href="https://apeirocomp.ru/">APEIRO<a/> <img src="https://apeirocomp.ru/static/images/logo.png" height="15px"></img> company<li\>
-  <li>I am interested in Computer Science, DevOps, Linux, Rust and automation.<li\>
-  <li>I am currently learning Rust, actix-web, Docker and PostgreSQL.<li\>
+  <li>I am interested in Computer Science, DevOps, Linux, Rust, Python and automation.<li\>
 </ul>
 
 ---
@@ -39,4 +38,13 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/godot/godot-original.svg" title="Godot" alt="Godot" width="40" height="40"/>&nbsp;
+</div>
+<br>
+<hr>
+<div>
+  <h2>My Stats:</h2>
+  
+  [![GitHub Streak](https://github-readme-streak-stats-vijaypur.vercel.app?user=BlackRavenoo&theme=dark&hide_border=true&border_radius=5.5&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat&fire=FF7F26&ring=FF7F26&currStreakLabel=EA8000&sideNums=FFC33D&background=333333)](https://git.io/streak-stats)
+  
+  [![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=BlackRavenoo&layout=compact&theme=darcula&hide=html,typescript,svelte,c%2B%2B,css,c)](https://github.com/anuraghazra/github-readme-stats)
 </div>
