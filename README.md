@@ -45,7 +45,7 @@
 <div>
   <h2>My Stats:</h2>
   
-  [![GitHub Streak](https://github-readme-streak-stats-vijaypur.vercel.app?user=BlackRavenoo&theme=dark&hide_border=true&border_radius=5.5&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat&fire=FF7F26&ring=FF7F26&currStreakLabel=EA8000&sideNums=FFC33D&background=333333)](https://git.io/streak-stats)
+  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=BlackRavenoo&theme=dark&hide_border=true&border_radius=5.5&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat&fire=FF7F26&ring=FF7F26&currStreakLabel=EA8000&sideNums=FFC33D&background=333333)](https://git.io/streak-stats)
   
   [![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=BlackRavenoo&layout=compact&theme=darcula&hide=html,typescript,svelte,c%2B%2B,css,c)](https://github.com/anuraghazra/github-readme-stats)
 </div>
